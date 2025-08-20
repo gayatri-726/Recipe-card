@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Recipe Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="recipe-card">
+    <h1>Chocolate Cake</h1>
+    <img src="cake.jpg" alt="Chocolate Cake">
+
+    <!-- Ingredients -->
+    <button id="toggleIngredients">Show Ingredients</button>
+    <ul id="ingredients" class="hidden">
+      <li>2 cups flour</li>
+      <li>1 cup sugar</li>
+      <li>½ cup cocoa powder</li>
+      <li>1 tsp baking powder</li>
+      <li>2 eggs</li>
+      <li>1 cup milk</li>
+    </ul>
+
+    <!-- Instructions -->
+    <h2>Instructions</h2>
+    <div id="steps">
+      <p class="step hidden">Step 1: Preheat oven to 180°C.</p>
+      <p class="step hidden">Step 2: Mix flour, sugar, cocoa powder.</p>
+      <p class="step hidden">Step 3: Add eggs & milk, whisk well.</p>
+      <p class="step hidden">Step 4: Bake for 30 minutes.</p>
+      <p class="step hidden">Step 5: Let it cool & serve.</p>
+    </div>
+    
+    <!-- Buttons -->
+    <button id="startCooking">Start Cooking</button>
+    <button id="nextStep" class="hidden">Next Step</button>
+    <button id="printRecipe">Print Recipe</button>
+
+    <!-- Info -->
+    <p class="info">Prep time: 15 mins | Serves: 4</p>
+    
+    <!-- Progress bar -->
+    <div id="progress-bar"><div id="progress"></div></div>
+
+    <!-- Timer -->
+    <p id="timer" class="hidden">Time Remaining: <span id="time">00:00</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
